@@ -69,7 +69,7 @@ All models were compared against baselines on a held-out 20% test set. Numbers c
    pip install -r requirements.txt
    ```
 2. **Download the DistilBERT model** (about 270 MB, too large for GitHub):
-   [ADD YOUR DOWNLOAD LINK HERE] and unzip it so that the folder `distilbert_phishing_mixed/` sits next to `app.py`. It must contain `config.json`, `model.safetensors`, `tokenizer.json` and `tokenizer_config.json`.
+   and unzip it so that the folder `distilbert_phishing_mixed/` sits next to `app.py`. It must contain `config.json`, `model.safetensors`, `tokenizer.json` and `tokenizer_config.json`.
 3. **Check the models load** (optional): `python test_load.py`
 4. **Start the app:**
    ```bash
@@ -82,7 +82,7 @@ All models were compared against baselines on a held-out 20% test set. Numbers c
 
 The raw datasets are not included (size, licensing and privacy: some contain real email addresses).
 
-- `Phishing_Email.csv`: [ADD SOURCE LINK]
+- `Phishing_Email.csv`: 
 - Human and AI-generated email corpus (`human_legit`, `human_phishing`, `llm_legit`, `llm_phishing`): [ADD SOURCE LINK]
 
 After cleaning (duplicates and empty emails removed, whitespace normalised): 3,191 emails for authorship (1,193 human, 1,998 AI) and 17,514 emails for phishing (10,977 safe, 6,537 phishing).
@@ -104,8 +104,10 @@ After cleaning (duplicates and empty emails removed, whitespace normalised): 3,1
 - The authorship model is unreliable on very short emails.
 
 ## Team
-
-[ADD TEAM MEMBER NAMES]
+Ayita Waheed
+Ayesha Tayyab
+Areeba Fatima
+Kashaf Samer
 
 ## Tech stack
 
