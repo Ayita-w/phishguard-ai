@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large model weights: host separately and link in the README
+distilbert_phishing_mixed/
+distilbert_phishing/
+*.safetensors
+
+# Raw datasets (size, licensing and privacy)
+*.csv
+
+# Misc
+.env
+.DS_Store
